@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F0EBE1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1E1A" media="(prefers-color-scheme: dark)">
+<title>Busog Bai – Budget Meal Buddy</title>
+<link rel="icon" type="image/png" href="/web/busogbailogo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/web/style.css">
+<script src="/web/chat.js" defer></script>
+</head>
+<body>
+<div class="shell">
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Busog Bai home">
+      <img class="brand-mark" src="/web/busogbailogo.png" alt="Busog Bai logo" width="28" height="28">
+      <span class="brand-name">Busog Bai</span>
+    </a>
+
+    <div class="topbar-actions">
+      <span class="dataset-chip" id="datasetChip" title="Menu records loaded from the dataset">
+        <i aria-hidden="true"></i><span id="datasetText">Menu dataset</span>
+      </span>
+
+      <div class="about">
+        <button type="button" class="ghost-btn" id="aboutBtn" aria-expanded="false" aria-controls="aboutPanel">About</button>
+        <div class="about-panel" id="aboutPanel" hidden>
+          <strong>Built for SDG 2: Zero Hunger</strong>
+          <p>Busog Bai helps students at USTP campus stalls find and afford enough food by showing listed menu prices, comparing stalls, and splitting a budget across meals.</p>
+          <p class="about-limits"><strong>About the data:</strong> the menu list was collected by our team at the USTP campus stalls. It is not an official price list, so prices may be outdated or incomplete. Confirm with the stall.</p>
+          <p class="about-limits">It can’t check stock, opening hours, ingredients, or nutrition.</p>
+        </div>
+      </div>
+
+      <button type="button" class="solid-btn" id="reset">
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+        New chat
+      </button>
+    </div>
+  </header>
+
+  <div class="banner" id="banner" role="alert" hidden></div>
+
+  <main class="thread" id="thread">
+
+    <section class="welcome" id="welcome">
+      <h1>Busog ka,<br>di bitin sa budget.</h1>
+      <p class="intro">Tell me how much you have. I’ll find what fits from the USTP campus stall menus, compare prices between stalls, or plan your pesos across the day.</p>
+
+      <aside class="notice" role="note" aria-label="Data disclaimer">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.2 2.6 19.6a1 1 0 0 0 .87 1.5h17.06a1 1 0 0 0 .87-1.5L12 3.2Z" fill="currentColor" opacity=".18"/><path d="M12 3.2 2.6 19.6a1 1 0 0 0 .87 1.5h17.06a1 1 0 0 0 .87-1.5L12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.15" fill="currentColor"/></svg>
+        <p><strong>Student-collected prices.</strong> Our team gathered these prices ourselves at the USTP campus stalls. They are not an official price list and may be outdated or have mistakes. Always confirm with the stall.</p>
+      </aside>
+
+      <form class="tag-form" id="budgetForm" autocomplete="off">
+        <label class="tag-label" for="budgetInput">Magkano ang budget mo?</label>
+        <div class="tag-row">
+          <div class="price-tag">
+            <span class="tag-peso" aria-hidden="true">₱</span>
+            <input id="budgetInput" type="text" inputmode="decimal" placeholder="50" maxlength="6" aria-label="Budget in pesos">
+          </div>
+          <button type="submit" class="find-btn" id="findBtn">Find meals</button>
+        </div>
+        <div class="quick" role="group" aria-label="Quick budgets">
+          <button type="button" data-budget="30">₱30</button>
+          <button type="button" data-budget="50">₱50</button>
+          <button type="button" data-budget="75">₱75</button>
+          <button type="button" data-budget="100">₱100</button>
+          <button type="button" data-budget="150">₱150</button>
+        </div>
+      </form>
+
+      <ul class="ideas" id="ideas">
+        <li><button type="button" data-prompt="Compare burger prices across stalls.">
+          <span class="idea-title">Compare burger prices</span>
+          <span class="idea-sub">See which stall is cheapest</span>
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </button></li>
+        <li><button type="button" data-prompt="I have ₱300 for 3 meals a day for 2 days. Help me plan my budget.">
+          <span class="idea-title">Plan ₱300 for 2 days</span>
+          <span class="idea-sub">3 meals a day, split evenly</span>
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </button></li>
+      </ul>
+    </section>
+
+    <section class="messages" id="messages" aria-label="Conversation" aria-live="polite"></section>
+  </main>
+
+  <footer class="composer-wrap">
+    <form id="chat" class="composer">
+      <label class="sr-only" for="message">Message Busog Bai</label>
+      <textarea id="message" rows="1" maxlength="1500" placeholder="Ask about meals or prices…" required></textarea>
+      <span class="counter" id="counter" hidden></span>
+      <button id="send" type="submit" aria-label="Send message" disabled>
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 16V4M4.5 9.5L10 4l5.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </button>
+    </form>
+    <p class="disclaimer">Prices were collected by our team at USTP stalls, are not official, and may have changed. Confirm with the stall.</p>
+  </footer>
+
+</div>
+</body>
+</html>

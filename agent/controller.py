@@ -1,0 +1,56 @@
+"""Ask the model what to do next. Only the workflow executes tools."""
+
+import json
+import os
+from functools import lru_cache
+
+from langchain_deepseek import ChatDeepSeek
+
+from agent.prompt import SYSTEM_PROMPT
+from tools.registry import TOOLS
+
+
+@lru_cache(maxsize=1)
+def model():
+    key = os.getenv("DEEPSEEK_API_KEY", "").strip()
+    if not key:
+        raise ValueError("Set DEEPSEEK_API_KEY in .env.")
+    llm = ChatDeepSeek(
+        model=os.getenv("DEEPSEEK_MODEL", "deepseek-flash"),
+        api_key=key,
+        max_retries=0,
+        timeout=25,
+        max_tokens=800,
+        temperature=0.2,
+        # Thinking is on by default. Off keeps replies quick and lets temperature apply.
+        extra_body={"thinking": {"type": "disabled"}},
+    )
+    if TOOLS:
+        return llm.bind_tools([tool.declaration(name) for name, tool in TOOLS.items()])
+    return llm
+
+
+def choose(state):
+    # Keep the page usable while the key is missing.
+    if not SYSTEM_PROMPT.strip() or not os.getenv("DEEPSEEK_API_KEY", "").strip():
+        return {"answer": "Chat is switched off because no DeepSeek API key is set. Add DEEPSEEK_API_KEY to .env (or Render's environment variables) and restart."}
+
+    # The model sees a bounded snapshot. Observations belong to this turn only.
+    data = {key: state[key] for key in ("query", "history", "observations")}
+    response = model().invoke([
+        ("system", SYSTEM_PROMPT),
+        ("human", json.dumps(data, ensure_ascii=False)),
+    ])
+    if response.tool_calls:
+        # The graph runs one action per decision and sends its result back.
+        call = response.tool_calls[0]
+        return {"tool": call["name"], "args": call["args"]}
+    if getattr(response, "invalid_tool_calls", None):
+        return {"answer": "I couldn't read the tool request. Please rephrase your question."}
+    content = response.content
+    if isinstance(content, list):
+        content = "\n".join(
+            block["text"] for block in content
+            if isinstance(block, dict) and block.get("type") == "text" and isinstance(block.get("text"), str)
+        )
+    return {"answer": str(content or "").strip() or "Could you clarify what you need?"}

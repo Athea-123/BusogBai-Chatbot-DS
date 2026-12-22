@@ -1,0 +1,133 @@
+Stall_ID,Stall,Menu_ID,Menu,Category,Price
+PM1,Pink Macchiato,PM_001,Regular Hotdog Sandwich,Snack,₱35.00
+PM01,Pink Macchiato,PM_SN_002,Chilli con Carne,Snack,₱45.00
+PM01,Pink Macchiato,PM_SN_003,Regular Burger,Snack,₱25.00
+PM01,Pink Macchiato,PM_SN_004,Chicken Burger,Snack,₱35.00
+PM01,Pink Macchiato,PM_SN_005,Barbecue Chicken Burger,Snack,₱35.00
+PM01,Pink Macchiato,PM_SN_006,Spicy buffalo Chicken Burger,Snack,₱35.00
+PM01,Pink Macchiato,PM_DRK_001,Caramel Macchiato,Drink,₱39.00
+PM01,Pink Macchiato,PM_DRK_002,Iced Americano,Drink,₱49.00
+PM01,Pink Macchiato,PM_DRK_003,Spanish Latte,Drink,₱49.00
+PM01,Pink Macchiato,PM_DRK_004,Café Mocha,Drink,₱59.00
+PM01,Pink Macchiato,PM_DRK_005,Matcha latte,Drink,₱85.00
+PM01,Pink Macchiato,PM_DRK_006,Strawberry Milk Blast,Drink,₱69.00
+PM01,Pink Macchiato,PM_DRK_007,Matcha Milk,Drink,₱85.00
+PM01,Pink Macchiato,PM_DRK_008,Strawberry Soda Pop,Drink,₱49.00
+PM01,Pink Macchiato,PM_DRK_009,Blueberry Soda Pop,Drink,₱49.00
+PM01,Pink Macchiato,PM_DRK_010,Green Apple Soda Pop,Drink,₱49.00
+RS02,Roy's Siomai,RS_SN_001,French Fries,Snack,₱50.00
+RS02,Roy's Siomai,RS_SN_002,Sharks Fin,Snack,₱25.00
+RS02,Roy's Siomai,RS_SN_003,Pastil Burger,Snack,₱25.00
+RS02,Roy's Siomai,RS_SN_004,Siomai,Snack,₱30.00
+RS02,Roy's Siomai,RS_DRK_001,Choco Cream Coffee,Drink,₱45.00
+RS02,Roy's Siomai,RS_DRK_002,Vanilla Cream Coffee,Drink,₱45.00
+RS02,Roy's Siomai,RS_DRK_003,Iced Coffee,Drink,₱45.00
+RS02,Roy's Siomai,RS_DRK_004,Iced Tea,Drink,₱20.00
+RS02,Roy's Siomai,RS_DRK_005,Pineapple,Drink,₱20.00
+RS02,Roy's Siomai,RS_DRK_006,Four Seasons,Drink,₱20.00
+NCY03,Nicyanas Drink Station,NCY_DRK_001,Iced Coffee,Drink,₱40.00
+NCY03,Nicyanas Drink Station,NCY_DRK_002,Cucumber Lemonade (Small),Drink,₱10.00
+NCY03,Nicyanas Drink Station,NCY_DRK_003,Cucumber Lemonade (Medium),Drink,₱15.00
+NCY03,Nicyanas Drink Station,NCY_DRK_004,Cucumber Lemonade (Large),Drink,₱30.00
+NCY03,Nicyanas Drink Station,NCY_DRK_005,Melon (Small),Drink,₱10.00
+NCY03,Nicyanas Drink Station,NCY_DRK_006,Melon (Medium),Drink,₱15.00
+NCY03,Nicyanas Drink Station,NCY_DRK_007,Melon (Large),Drink,₱30.00
+NCY03,Nicyanas Drink Station,NCY_DRK_008,Lemonade (Small),Drink,₱10.00
+NCY03,Nicyanas Drink Station,NCY_DRK_009,Lemonade (Medium),Drink,₱15.00
+NCY03,Nicyanas Drink Station,NCY_DRK_010,Lemonade (Large),Drink,₱30.00
+FB04,France Bistro,FB_ML_001,Macdow Fillet Alacarte,Meal,₱50.00
+FB04,France Bistro,FB_ML_002,Jolly Longganisa Alacarte,Meal,₱50.00
+FB04,France Bistro,FB_ML_003,Dimsum Siomai Alacarte,Meal,₱50.00
+FB04,France Bistro,FB_ML_004,Chorizo de Cebu Alacarte,Meal,₱50.00
+FB04,France Bistro,FB_ML_005,Spam Alacarte,Meal,₱50.00
+FB04,France Bistro,FB_ML_006,Beef Loaf Alacarte,Meal,₱50.00
+FB04,France Bistro,FB_ML_007,Homemade Longganisa Alacarte,Meal,₱55.00
+FB04,France Bistro,FB_ML_008,Premium Tocino Alacarte,Meal,₱55.00
+FB04,France Bistro,FB_ML_009,Chicken Cheese Alacarte,Meal,₱55.00
+FB04,France Bistro,FB_ML_010,Macdow Fillet w/ drink,Meal,₱65.00
+FB04,France Bistro,FB_ML_011,Jolly Longganisa w/ drink,Meal,₱65.00
+FB04,France Bistro,FB_ML_012,Dimsum Siomai w/ drink,Meal,₱65.00
+FB04,France Bistro,FB_ML_013,Chorizo de Cebu w/ drink,Meal,₱65.00
+FB04,France Bistro,FB_ML_014,Spam w/ drink,Meal,₱65.00
+FB04,France Bistro,FB_ML_015,Beef Loaf w/ drink,Meal,₱65.00
+FB04,France Bistro,FB_ML_016,Homemade Longganisa w/ drink,Meal,₱75.00
+FB04,France Bistro,FB_ML_017,Premium Tocino w/ drink,Meal,₱75.00
+FB04,France Bistro,FB_ML_018,Chicken Cheese w/ drink,Meal,₱75.00
+FB04,France Bistro,FB_SN_001,Ala Jcow Donut ,Snack,₱15.00
+FB04,France Bistro,FB_SN_002,Crispy Fries,Snack,₱40.00
+FB04,France Bistro,FB_SN_003,Burger Patty w/ Fries,Snack,₱55.00
+FB04,France Bistro,FB_SN_004,Macdow Chicken Fillet w/ Fries,Snack,₱60.00
+FB04,France Bistro,FB_SN_005,Ala Jcow Donut,Snack,₱30.00
+FB04,France Bistro,FB_SN_006,Crispy Fries,Snack,₱55.00
+FB04,France Bistro,FB_SN_007,Burger Patty w/ Fries,Snack,₱70.00
+FB04,France Bistro,FB_SN_008,Macdow Chicken Fillet w/ Fries,Snack,₱75.00
+VLS05,Val's Food Hub,VLS_ML_001,Chicken Liver and Egg,Meal,₱55.00
+VLS05,Val's Food Hub,VLS_ML_002,Corned Beef,Meal,₱50.00
+VLS05,Val's Food Hub,VLS_ML_003,Sardines w/ Egg,Meal,₱40.00
+VLS05,Val's Food Hub,VLS_ML_004,Embutido Rice Topping,Meal,₱50.00
+VLS05,Val's Food Hub,VLS_ML_005,Luncheon Meat w/ Egg,Meal,₱55.00
+VLS05,Val's Food Hub,VLS_ML_006,Chicken Sisig w/ Egg,Meal,₱50.00
+VLS05,Val's Food Hub,VLS_ML_007,Hotdog w/ Egg,Meal,₱55.00
+VLS05,Val's Food Hub,VLS_ML_008,Burger Steak Rice Toppings,Meal,₱50.00
+VLS05,Val's Food Hub,VLS_ML_009,Hotdog Rice Topping,Meal,₱40.00
+VLS05,Val's Food Hub,VLS_ML_010,Pork Sisig,Meal,₱50.00
+VLS05,Val's Food Hub,VLS_ML_011,Fried Chicken w/ Rice,Meal,₱65.00
+VLS05,Val's Food Hub,VLS_ML_012,Chicken Feet Adobo,Meal,₱50.00
+VLS05,Val's Food Hub,VLS_ML_013,Chicken Bola-Bola,Meal,₱55.00
+VLS05,Val's Food Hub,VLS_ML_014,Buffalo Wings,Meal,₱65.00
+VLS05,Val's Food Hub,VLS_SN_001,Hotdog in a bun w/ Cheese,Snack,₱40.00
+VLS05,Val's Food Hub,VLS_SN_002,Hotdog in a bun (regular),Snack,₱30.00
+VLS05,Val's Food Hub,VLS_SN_003,Pancit Canton w/ Bun,Snack,₱38.00
+VLS05,Val's Food Hub,VLS_SN_004,Pancit Canton,Snack,₱28.00
+VLS05,Val's Food Hub,VLS_DRK_001,Orange Juice (Small),Drink,₱10.00
+VLS05,Val's Food Hub,VLS_DRK_002,Orange Juice (Medium),Drink,₱15.00
+VLS05,Val's Food Hub,VLS_DRK_003,Orange Juice (Large),Drink,₱25.00
+GLM06,Gulaman District,GLM_ML_001,Chao Fan,Meal,₱45.00
+GLM06,Gulaman District,GLM_ML_002,Spicy Chicken Adobo,Meal,₱60.00
+GLM06,Gulaman District,GLM_ML_003,Sweet & Sour Chicken,Meal,₱60.00
+GLM06,Gulaman District,GLM_ML_004,Chicken Strips,Meal,₱60.00
+GLM06,Gulaman District,GLM_ML_005,Buffalo Wings,Meal,₱60.00
+GLM06,Gulaman District,GLM_ML_006,Chicken Shawarma,Meal,₱70.00
+GLM06,Gulaman District,GLM_ML_007,Chicken Lollipop w/ Rice,Meal,₱55.00
+GLM06,Gulaman District,GLM_ML_008,Chicken Soupack,Meal,₱70.00
+GLM06,Gulaman District,GLM_ML_009,Chicken Neck,Meal,₱20.00
+GLM06,Gulaman District,GLM_ML_010,Chicken Skin,Meal,₱20.00
+GLM06,Gulaman District,GLM_DRK_011,Iced Tead (Small),Drink,₱10.00
+GLM06,Gulaman District,GLM_DRK_012,Iced Tead (Medium),Drink,₱15.00
+GLM06,Gulaman District,GLM_DRK_013,Iced Tead (Large),Drink,₱20.00
+GLM06,Gulaman District,GLM_DRK_014,Iced Tead (X-Large),Drink,₱30.00
+GLM06,Gulaman District,GLM_DRK_015,Blue Lemonade (Small),Drink,₱10.00
+GLM06,Gulaman District,GLM_DRK_016,Blue Lemonade (Medium),Drink,₱15.00
+GLM06,Gulaman District,GLM_DRK_017,Blue Lemonade (Large),Drink,₱20.00
+GLM06,Gulaman District,GLM_DRK_018,Blue Lemonade (X-Large),Drink,₱30.00
+GLM06,Gulaman District,GLM_DRK_019,Choco (Small),Drink,₱10.00
+GLM06,Gulaman District,GLM_DRK_020,Choco  (Medium),Drink,₱15.00
+GLM06,Gulaman District,GLM_DRK_021,Choco  (Large),Drink,₱20.00
+GLM06,Gulaman District,GLM_DRK_022,Choco  (X-Large),Drink,₱30.00
+GLM06,Gulaman District,GLM_DRK_023,Cucumber (Small),Drink,₱10.00
+GLM06,Gulaman District,GLM_DRK_024,Cucumber (Medium),Drink,₱15.00
+GLM06,Gulaman District,GLM_DRK_025,Cucumber (Large),Drink,₱20.00
+GLM06,Gulaman District,GLM_DRK_026,Cucumber (X-Large),Drink,₱30.00
+FE07,Foodtrip Express,FE_ML_001,Pork Dumpling w/ Rice (3 pcs),Meal,₱43.00
+FE07,Foodtrip Express,FE_ML_002,Beef Dumpling w/ Rice (3 pcs),Meal,₱50.00
+FE07,Foodtrip Express,FE_SN_003,Shawarma,Snack,₱40.00
+FE07,Foodtrip Express,FE_SN_004,Ham and Cheese Sandwhich,Snack,₱35.00
+FE07,Foodtrip Express,FE_SN_005,Clubhouse Sandwhich,Snack,₱38.00
+FE07,Foodtrip Express,FE_ML_006,Steemed Pork w/ Rice,Meal,₱50.00
+FE07,Foodtrip Express,FE_ML_007,Stuffed Shrimp w/ Rice,Meal,₱50.00
+FE07,Foodtrip Express,FE_DRK_008,Coke Float,Drink,₱39.00
+FE07,Foodtrip Express,FE_DRK_009,Coffee Float,Drink,₱39.00
+JD08,Jude's Food Trip,JD_SN_001,Koi-Koi w/ Gravy & Chicharon,Snack,₱17.00
+JD08,Jude's Food Trip,JD_SN_002,Koi-Koi w/ Corndog,Snack,₱27.00
+JD08,Jude's Food Trip,JD_ML_003,Chicken Teriyaki,Meal,₱45.00
+JD08,Jude's Food Trip,JD_ML_004,Chicken Katsu,Meal,₱48.00
+JD08,Jude's Food Trip,JD_ML_005,Katsu Bun,Meal,₱35.00
+JD08,Jude's Food Trip,JD_ML_006,Penne Arabbiata,Meal,₱39.00
+JD08,Jude's Food Trip,JD_ML_007,Lechon Kawali,Meal,₱60.00
+JD08,Jude's Food Trip,JD_SN_008,Corndog,Snack,₱10.00
+JD08,Jude's Food Trip,JD_SN_009,Tempura,Snack,₱25.00
+JD08,Jude's Food Trip,JD_SN_010,Kikiam,Snack,₱25.00
+JD08,Jude's Food Trip,JD_SN_011,Maruya,Snack,₱15.00
+JD08,Jude's Food Trip,JD_SN_012,Fishball,Snack,₱25.00
+JD08,Jude's Food Trip,JD_SN_013,Cheese sticks,Snack,₱25.00
+JD08,Jude's Food Trip,JD_SN_014,Dynamite,Snack,₱25.00
