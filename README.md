@@ -137,12 +137,9 @@ Put `main.py` and `requirements.txt` at the repository root. Make sure `.gitigno
 
 ## Links
 
-- **Repository:** https://github.com/Athea-123/BUSOGBAI_CHATBOT
-- **Live app:** add your Render link here after deployment
+- **Repository:** https://github.com/Athea-123/BusogBai-Chatbot-DS.git
 
 ## Team contributions and credits
 
 - **Athea Jane Budlong:** Implemented the core backend code, agent tools, and guardrails, and ran automated and live testing.
 - **Jynobelle Margareth Jacobo:** Gathered and compiled the menu dataset and designed the user interface.
-
-Built as a pair project from the DS314 starter repository. We added the identity and prompt, the dataset and its cleaning, retrieval, five tools, input and output guards, the redesigned interface, tests, and documentation. Built with FastAPI, LangGraph, LangChain DeepSeek, Pydantic, and `python-dotenv`, using the DeepSeek API.

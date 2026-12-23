@@ -2,7 +2,7 @@
 
 **File:** `menu_dataset.csv` — 132 menu records from 8 USTP campus food stalls.
 **Columns:** `Stall_ID, Stall, Menu_ID, Menu, Category, Price`.
-**Source:** collected by the project team ourselves at the USTP campus stalls (real listed prices, not synthetic), on _[add collection date(s)]_.
+**Source:** collected by the project team ourselves at the USTP campus stalls (real listed prices, not synthetic).
 **Disclaimer:** this is student-collected data, not an official price list from USTP or the stalls. Prices may be outdated, incomplete or contain collection mistakes.
 It is the only verified source; the chatbot has no stock, hours, ingredient, nutrition, allergen or location data.
 
