@@ -113,11 +113,7 @@ Memory stores the last 10 messages (5 exchanges) of the current browser session 
 
 ## 9. Testing and Results
 
-**Automated Tests (no API key required):** Running `.\.venv\Scripts\python.exe -m unittest discover -s tests -v` executes 55 unit tests that all pass—covering data cleaning, all five tools, retrieval, input/output guards, graph routing, argument validation, step loop limits, session memory, blocking storage of refused messages, and API endpoints. These tests use a scripted stand-in for the model to verify application logic deterministically.
-
 **Fixed bugs:** *"meals under ₱50"* returned only drinks and snacks, *"burgers"* matched nothing because of the plural, and filler questions returned random items with an `ok` status. A later live run also showed that Roy's Siomai was reported with 12 items instead of 10, because other stalls' siomai items were counted. The retrieval fix was checked with a direct search and a live rerun.
-
-**Live DeepSeek Demo Tests (`scripts/run_demo_tests.py`):** Run against the live DeepSeek API (`deepseek-flash`) and recorded in `TEST_RESULTS.md`. Wording can differ between runs.
 
 | # | Test | Input | Expected | Actual |
 | --- | --- | --- | --- | --- |
